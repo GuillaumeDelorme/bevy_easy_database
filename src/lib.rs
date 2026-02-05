@@ -187,7 +187,7 @@ fn save_component_changes<T: Serialize + Component>(
         let serialized = bincode::serialize(&component).expect("Failed to serialize component");
 
         partition
-            .insert(entity.index().to_be_bytes(), serialized)
+            .insert(entity.index().index().to_be_bytes(), serialized)
             .expect("Failed to insert into database");
     }
 }
@@ -204,7 +204,7 @@ fn handle_component_removal<T: Component>(
 
     for entity in removed.read() {
         partition
-            .remove(entity.index().to_be_bytes())
+            .remove(entity.index().index().to_be_bytes())
             .expect("Failed to remove from database");
     }
 }
