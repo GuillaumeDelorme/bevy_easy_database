@@ -16,8 +16,8 @@ Add this to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-bevy_database = "0.4.0"
-bevy = { version = "0.18.0", features = ["serialize"] }
+bevy_database = "0.5.0"
+bevy = { version = "0.19.0", features = ["serialize"] }
 ```
 
 ## Quick Start
@@ -151,6 +151,7 @@ fn draw_gizmos(mut gizmos: Gizmos, transforms: Query<&Transform, Without<Camera>
 
 | bevy | bevy_easy_database |
 |------|--------------------|
+| 0.19 | 0.5                |
 | 0.18 | 0.4                |
 | 0.17 | 0.3                |
 | 0.16 | 0.2                |
